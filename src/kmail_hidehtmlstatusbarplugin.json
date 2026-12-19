@@ -1,0 +1,9 @@
+{
+    "KPlugin": {
+        "Description": "Hide the HTML status bar, the vertical bar on the left of the message.",
+        "Description[it]": "Nasconde la barra di stato HTML, la barra verticale a sinistra del messaggio.",
+        "EnabledByDefault": false,
+        "Name": "Hide HTML Status Bar for KMail",
+        "Version": "1.0"
+    }
+}
